@@ -1,4 +1,4 @@
 # qaida-audio
 
-Qaida Noorania lesson audio for Daily Amal Companion — Rasool Academy, used with permission.
+Qaida Noorania lesson audio for Dainik Islam Songi — Rasool Academy, used with permission.
 
